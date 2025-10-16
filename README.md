@@ -1,0 +1,1 @@
+Template made with html,css with transition and responsiveness
